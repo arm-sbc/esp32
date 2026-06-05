@@ -1,0 +1,89 @@
+.blockly-workspace {
+  width: 100%;
+  height: 100%;
+}
+
+.blockly-div {
+  width: 100%;
+  height: 100%;
+}
+
+/* Targeted Blockly text styling - avoid universal selector */
+.blocklyText {
+  fill: #000000 !important;
+  color: #000000 !important;
+  font-family: Arial, sans-serif !important;
+}
+
+.blocklyText text,
+.blocklyText tspan {
+  fill: #000000 !important;
+  color: #000000 !important;
+  font-family: Arial, sans-serif !important;
+}
+
+.blockly-field-text text,
+.blockly-field-label text,
+.blockly-field-input text {
+  fill: #000000 !important;
+  color: #000000 !important;
+  font-family: Arial, sans-serif !important;
+}
+
+/* Blockly block backgrounds - restore proper colors */
+.blocklyDraggable {
+  fill: inherit !important;
+}
+
+.blocklyBlockCanvas .blocklyDraggable {
+  fill: inherit !important;
+}
+
+/* Basic toolbox */
+.blocklyToolboxDiv {
+  background: #f0f0f0;
+  border-right: 1px solid #ccc;
+  width: 200px;
+}
+
+.blocklyTreeLabel {
+  color: black;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+}
+
+/* Basic workspace */
+.blocklyMainBackground {
+  fill: white;
+}
+
+.blocklyBlockCanvas {
+  background: white;
+}
+
+/* Responsive Toolbox */
+@media (max-width: 768px) {
+  .blocklyToolboxDiv {
+    width: 240px;
+  }
+  
+  .blocklyTreeLabel {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .blocklyToolboxDiv {
+    width: 200px;
+  }
+  
+  .blocklyTreeLabel {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+  
+  .blocklyTreeRow {
+    margin-bottom: 10px;
+  }
+}

@@ -1,0 +1,220 @@
+.simulator-container {
+  display: flex;
+  gap: 20px;
+  height: 100%;
+  padding: 20px;
+}
+
+.simulator-board {
+  flex: 1;
+  background-color: #333;
+  border-radius: 8px;
+  padding: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.simulator-board h3 {
+  margin-top: 0;
+  color: #ffffff !important;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.board-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.led-section, .button-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.led-section h4, .button-section h4 {
+  margin: 0 0 15px 0;
+  color: #cccccc !important;
+  font-family: Arial, sans-serif;
+}
+
+.led-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.led-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.led-indicator {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid #666;
+  transition: all 0.3s ease;
+}
+
+.led-indicator.on {
+  background-color: #ff0000;
+  box-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000;
+}
+
+.led-indicator.off {
+  background-color: #222;
+  border-color: #444;
+}
+
+.led-label {
+  font-size: 12px;
+  color: #aaaaaa !important;
+  font-family: Arial, sans-serif;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.button-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.button-simulator {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #666;
+  border: 2px solid #888;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  color: #fff;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button-simulator:hover {
+  background-color: #777;
+}
+
+.button-simulator.pressed {
+  background-color: #444;
+  transform: scale(0.95);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.simulator-controls {
+  flex: 1;
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 400px;
+}
+
+.simulator-controls h3 {
+  margin-top: 0;
+  color: #333333 !important;
+  font-family: Arial, sans-serif;
+}
+
+.control-panel {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.sim-button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #2196f3;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.sim-button:hover {
+  background-color: #1976d2;
+}
+
+.simulation-info {
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.simulation-info h4 {
+  margin-top: 0;
+  color: #333333 !important;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+
+.state-display {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.state-section {
+  background-color: #f5f5f5;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.state-section h5 {
+  margin: 0 0 10px 0;
+  color: #555555 !important;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.state-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+  font-size: 12px;
+}
+
+.state-label {
+  color: #666666 !important;
+  font-family: Arial, sans-serif;
+}
+
+.state-value {
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}
+
+.state-value.on, .state-value.pressed {
+  color: #4caf50 !important;
+}
+
+.state-value.off, .state-value.released {
+  color: #f44336 !important;
+}
+
+/* Force all simulator text to be visible */
+.simulator-container * {
+  font-family: Arial, sans-serif !important;
+}
+
+.simulator-board * {
+  color: #ffffff !important;
+}
+
+.simulator-controls * {
+  color: #000000 !important;
+}
